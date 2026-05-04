@@ -1,0 +1,30 @@
+CORPOCAFE DEMO ACCOUNTS
+=======================
+
+The following accounts are set up for testing different roles in the application.
+Common Password for all accounts: 123456
+
+1. Admin Panel
+   Email: admin@corpocafe.com
+   Role: Full access to categories, products, staff, and all orders.
+
+2. Chef Panel
+   Email: chef@corpocafe.com
+   Role: Manage kitchen tickets (Pending -> Cooking -> Ready).
+
+3. Staff Panel (Service Hub)
+   Email: staff@corpocafe.com
+   Role: Handover ready orders to customers (Ready -> Completed).
+
+4. Manager Panel
+   Email: manager@corpocafe.com
+   Role: Oversight and dashboard access.
+
+5. User App
+   Email: user@corpocafe.com
+   Role: Regular customer role for ordering food.
+
+NOTE:
+If any of these accounts are not yet created in your Firebase project, 
+you can use the "Sign Up" screen in the app to create a new user account, 
+or use the Admin Panel's "Staff List" to create new role-based accounts.
